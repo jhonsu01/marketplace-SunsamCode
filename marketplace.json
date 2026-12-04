@@ -474,7 +474,7 @@
       "description": "Write, edit (find/replace, comments, tracked changes), mail-merge, convert and preview documents with the WordCraft word processor installed on Windows, macOS or Linux. Not affiliated with WordCraft or Storytold.",
       "category": "Productivity",
       "brandColor": "#2B579A",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/wordcraft-mcp-server",
@@ -499,13 +499,13 @@
       ],
       "icon": "icons/wordcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/wordcraft-mcp-server/releases/download/v1.0.2/wordcraft-mcp-server.mcpb",
-        "sha256": "e459cc56958985333ffe848f93c9775d7218bb87a9cd749fcf6751123d6bb8f0",
-        "size": 274187
+        "url": "https://github.com/jhonsu01/wordcraft-mcp-server/releases/download/v1.0.3/wordcraft-mcp-server.mcpb",
+        "sha256": "bef7eb3006a1351eb18cefcec21ceb3a8bd3050cb3445bb1bf1916c56c54fc4e",
+        "size": 274272
       },
-      "releaseTag": "v1.0.2",
-      "releaseDate": "2026-12-04T22:23:50Z"
+      "releaseTag": "v1.0.3",
+      "releaseDate": "2026-12-04T22:34:25Z"
     }
   ],
-  "updatedAt": "2026-12-04T22:24:26.930Z"
+  "updatedAt": "2026-12-04T22:34:38.438Z"
 }
