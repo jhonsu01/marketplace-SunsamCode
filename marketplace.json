@@ -54,7 +54,7 @@
       "description": "Create, edit and convert presentations with the DeckCraft app installed on Windows, macOS or Linux: slides with bullets, pictures, charts, tables and notes, themes, transitions, PowerPoint pptx, pdf and slide images. Not affiliated with DeckCraft or Storytold.",
       "category": "Productivity",
       "brandColor": "#F26B1D",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/deckcraft-mcp-server",
@@ -77,12 +77,12 @@
       ],
       "icon": "icons/deckcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/deckcraft-mcp-server/releases/download/v1.0.0/deckcraft-mcp-server.mcpb",
-        "sha256": "9ca8405f0a4aa522f2e49ccf38faa0fe006ac343d30f7d5785e16ca5e5847645",
-        "size": 276809
+        "url": "https://github.com/jhonsu01/deckcraft-mcp-server/releases/download/v1.0.1/deckcraft-mcp-server.mcpb",
+        "sha256": "d3d860c86e704532d43929cbca353bfb90e4b73fb9a888b2678ddd6d958dfa12",
+        "size": 276984
       },
-      "releaseTag": "v1.0.0",
-      "releaseDate": "2026-10-14T14:32:10Z"
+      "releaseTag": "v1.0.1",
+      "releaseDate": "2026-12-04T22:23:58Z"
     },
     {
       "name": "designcraft-mcp-server",
@@ -168,7 +168,7 @@
       "description": "Split, trim, edit (effects, color looks, titles, speed, audio), join, convert and export video with the FilmCraft editor installed on Windows, macOS or Linux, and keep every edit editable. Not affiliated with FilmCraft or Storytold.",
       "category": "Design",
       "brandColor": "#EA580C",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/filmcraft-mcp-server",
@@ -193,12 +193,12 @@
       ],
       "icon": "icons/filmcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/filmcraft-mcp-server/releases/download/v1.1.4/filmcraft-mcp-server.mcpb",
-        "sha256": "39b716b8fe870d50b2010f91c77d0af6bb54ea33b50bff42b105a9a47f30a5a5",
-        "size": 286195
+        "url": "https://github.com/jhonsu01/filmcraft-mcp-server/releases/download/v1.1.5/filmcraft-mcp-server.mcpb",
+        "sha256": "e90022b71668b86776757e4f62f5259b24b51146c28e32ed75b500d24aae8d78",
+        "size": 286245
       },
-      "releaseTag": "v1.1.4",
-      "releaseDate": "2026-10-13T23:36:20Z"
+      "releaseTag": "v1.1.5",
+      "releaseDate": "2026-12-04T22:24:05Z"
     },
     {
       "name": "gridcraft-mcp-server",
@@ -474,7 +474,7 @@
       "description": "Write, edit (find/replace, comments, tracked changes), mail-merge, convert and preview documents with the WordCraft word processor installed on Windows, macOS or Linux. Not affiliated with WordCraft or Storytold.",
       "category": "Productivity",
       "brandColor": "#2B579A",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/wordcraft-mcp-server",
@@ -499,13 +499,13 @@
       ],
       "icon": "icons/wordcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/wordcraft-mcp-server/releases/download/v1.0.1/wordcraft-mcp-server.mcpb",
-        "sha256": "caf609f6cd8d85ee8d109449ca4d01dce71a8da8b774e1e481d5272a759d0623",
-        "size": 272703
+        "url": "https://github.com/jhonsu01/wordcraft-mcp-server/releases/download/v1.0.2/wordcraft-mcp-server.mcpb",
+        "sha256": "e459cc56958985333ffe848f93c9775d7218bb87a9cd749fcf6751123d6bb8f0",
+        "size": 274187
       },
-      "releaseTag": "v1.0.1",
-      "releaseDate": "2026-10-14T05:34:44Z"
+      "releaseTag": "v1.0.2",
+      "releaseDate": "2026-12-04T22:23:50Z"
     }
   ],
-  "updatedAt": "2026-10-14T14:33:17.754Z"
+  "updatedAt": "2026-12-04T22:24:26.930Z"
 }
