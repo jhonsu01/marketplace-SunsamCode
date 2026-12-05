@@ -10,6 +10,43 @@
   "homepage": "https://github.com/jhonsu01/marketplace-SunsamCode",
   "connectors": [
     {
+      "name": "anicraft-mcp-server",
+      "displayName": "AniCraft Bridge",
+      "shortDescription": "Make 2D animations, GIFs and Lottie with your local AniCraft",
+      "description": "Make 2D animations with the AniCraft app installed on Windows, macOS or Linux: layers of shapes and text with eased keyframe tweens, edits of .anicraft and Animate .fla files, and export to GIF, MP4, WebM, animated PNG / WebP, HTML, Lottie and sprite sheets. Not affiliated with AniCraft or Storytold.",
+      "category": "Design",
+      "brandColor": "#C9B400",
+      "version": "1.0.0",
+      "author": "Jhon Supelano",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/jhonsu01/anicraft-mcp-server",
+      "homepage": "https://github.com/jhonsu01/anicraft-mcp-server",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "tools": [
+        "create_animation",
+        "edit_animation",
+        "export_animation",
+        "render_frames",
+        "get_animation_info",
+        "list_anicraft_catalog",
+        "run_anicraft_commands",
+        "open_in_anicraft",
+        "get_anicraft_status"
+      ],
+      "icon": "icons/anicraft-mcp-server.png",
+      "mcpb": {
+        "url": "https://github.com/jhonsu01/anicraft-mcp-server/releases/download/v1.0.0/anicraft-mcp-server.mcpb",
+        "sha256": "76b69ce8f6842e530fc22d6848181585a771ba6a750f3bafa1834e0400b95bb5",
+        "size": 315681
+      },
+      "releaseTag": "v1.0.0",
+      "releaseDate": "2026-12-05T03:56:55Z"
+    },
+    {
       "name": "audacity-mcp-server",
       "displayName": "Audacity Bridge",
       "shortDescription": "Split, trim, convert, mix and add effects to audio with your local Audacity 4",
@@ -162,6 +199,44 @@
       "releaseDate": "2026-10-13T23:35:54Z"
     },
     {
+      "name": "figcraft-mcp-server",
+      "displayName": "FigCraft Bridge",
+      "shortDescription": "Design screens, components and frames with your local FigCraft",
+      "description": "Design screens, web pages, components and icons with the FigCraft app installed on Windows, macOS or Linux: frames with auto layout, text, shapes and components with instances, a design review with automatic fixes, and export to PNG, JPG, SVG, PDF and WEBP. Not affiliated with FigCraft or Storytold.",
+      "category": "Design",
+      "brandColor": "#12C996",
+      "version": "1.0.0",
+      "author": "Jhon Supelano",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/jhonsu01/figcraft-mcp-server",
+      "homepage": "https://github.com/jhonsu01/figcraft-mcp-server",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "tools": [
+        "create_design",
+        "edit_design",
+        "export_design",
+        "review_design",
+        "get_design_info",
+        "render_design",
+        "list_figcraft_catalog",
+        "run_figcraft_commands",
+        "open_in_figcraft",
+        "get_figcraft_status"
+      ],
+      "icon": "icons/figcraft-mcp-server.png",
+      "mcpb": {
+        "url": "https://github.com/jhonsu01/figcraft-mcp-server/releases/download/v1.0.0/figcraft-mcp-server.mcpb",
+        "sha256": "8d6c3da8a305363961b93930eafc01f53d35134174aa72693294a455fb6c63bf",
+        "size": 305624
+      },
+      "releaseTag": "v1.0.0",
+      "releaseDate": "2026-12-05T03:56:51Z"
+    },
+    {
       "name": "filmcraft-mcp-server",
       "displayName": "FilmCraft Bridge",
       "shortDescription": "Edit, trim, join and convert videos with your local FilmCraft",
@@ -274,6 +349,81 @@
       },
       "releaseTag": "v1.0.3",
       "releaseDate": "2026-10-13T23:35:59Z"
+    },
+    {
+      "name": "mailcraft-mcp-server",
+      "displayName": "MailCraft Bridge",
+      "shortDescription": "Read, search and convert mail files and draft replies with your local MailCraft",
+      "description": "Read, search and convert mail with the MailCraft app installed on Windows, macOS or Linux: messages of mailboxes, .eml, .mbox and Outlook .pst files, calendars and contacts, conversion between .mailcraft, .mbox, .eml, .ics and .vcf, and drafts saved as .eml. Never sends mail. Not affiliated with MailCraft or UCS Labs.",
+      "category": "Productivity",
+      "brandColor": "#1E5BD8",
+      "version": "1.0.0",
+      "author": "Jhon Supelano",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/jhonsu01/mailcraft-mcp-server",
+      "homepage": "https://github.com/jhonsu01/mailcraft-mcp-server",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "tools": [
+        "list_messages",
+        "read_message",
+        "get_mailbox_info",
+        "list_calendar_and_contacts",
+        "convert_mail",
+        "draft_message",
+        "list_mailcraft_catalog",
+        "run_mailcraft_commands",
+        "open_in_mailcraft",
+        "get_mailcraft_status"
+      ],
+      "icon": "icons/mailcraft-mcp-server.png",
+      "mcpb": {
+        "url": "https://github.com/jhonsu01/mailcraft-mcp-server/releases/download/v1.0.0/mailcraft-mcp-server.mcpb",
+        "sha256": "18c1159c5ff1257d5e607fe7883728261bffc81cacce3fdc849589bef59668e2",
+        "size": 298261
+      },
+      "releaseTag": "v1.0.0",
+      "releaseDate": "2026-12-05T03:57:09Z"
+    },
+    {
+      "name": "materialcraft-mcp-server",
+      "displayName": "MaterialCraft Bridge",
+      "shortDescription": "Make PBR materials and cook .sbs graphs with your local MaterialCraft",
+      "description": "Make PBR materials with the MaterialCraft app installed on Windows, macOS or Linux: materials from a photo or from values, cooking of Substance Designer .sbs and .mcraft packages into texture maps, portable .mcmat materials and 3D renders. Not affiliated with MaterialCraft or Storytold.",
+      "category": "Design",
+      "brandColor": "#138A96",
+      "version": "1.0.0",
+      "author": "Jhon Supelano",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/jhonsu01/materialcraft-mcp-server",
+      "homepage": "https://github.com/jhonsu01/materialcraft-mcp-server",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "tools": [
+        "create_material",
+        "cook_material",
+        "export_material",
+        "render_material",
+        "get_material_info",
+        "list_materialcraft_catalog",
+        "run_materialcraft_commands",
+        "open_in_materialcraft",
+        "get_materialcraft_status"
+      ],
+      "icon": "icons/materialcraft-mcp-server.png",
+      "mcpb": {
+        "url": "https://github.com/jhonsu01/materialcraft-mcp-server/releases/download/v1.0.0/materialcraft-mcp-server.mcpb",
+        "sha256": "574c5c3174c042e249077232e12a406eed4cd380580f2140a6d52d3983c2f9b2",
+        "size": 306923
+      },
+      "releaseTag": "v1.0.0",
+      "releaseDate": "2026-12-05T03:57:05Z"
     },
     {
       "name": "pdfcraft-mcp-server",
@@ -401,6 +551,42 @@
       "releaseDate": "2026-10-14T14:32:06Z"
     },
     {
+      "name": "texturecraft-mcp-server",
+      "displayName": "TextureCraft Bridge",
+      "shortDescription": "Texture 3D models and export game-ready maps with your local TextureCraft",
+      "description": "Texture 3D models with the TextureCraft app installed on Windows, macOS or Linux: fills, procedural patterns, built-in materials, projected pictures and decals on your meshes, baked mesh maps, and texture export for glTF, Unreal, Unity, Blender and Godot with the mesh. Not affiliated with TextureCraft or Storytold.",
+      "category": "Design",
+      "brandColor": "#C4622A",
+      "version": "1.0.0",
+      "author": "Jhon Supelano",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/jhonsu01/texturecraft-mcp-server",
+      "homepage": "https://github.com/jhonsu01/texturecraft-mcp-server",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "tools": [
+        "texture_model",
+        "export_textures",
+        "render_model",
+        "get_model_info",
+        "list_texturecraft_catalog",
+        "run_texturecraft_commands",
+        "open_in_texturecraft",
+        "get_texturecraft_status"
+      ],
+      "icon": "icons/texturecraft-mcp-server.png",
+      "mcpb": {
+        "url": "https://github.com/jhonsu01/texturecraft-mcp-server/releases/download/v1.0.0/texturecraft-mcp-server.mcpb",
+        "sha256": "872a606fd6022340fa64d428e5b4b6c84ad1b9c94b7dd5ce917df318bd7ebe67",
+        "size": 301178
+      },
+      "releaseTag": "v1.0.0",
+      "releaseDate": "2026-12-05T03:57:00Z"
+    },
+    {
       "name": "vectormagic-mcp-server",
       "displayName": "Vector Magic Bridge",
       "shortDescription": "Vectorize bitmaps into SVG, AI, EPS, PDF or DXF with your local Vector Magic",
@@ -507,5 +693,5 @@
       "releaseDate": "2026-12-04T22:34:25Z"
     }
   ],
-  "updatedAt": "2026-12-04T22:34:38.438Z"
+  "updatedAt": "2026-12-05T03:58:24.845Z"
 }
