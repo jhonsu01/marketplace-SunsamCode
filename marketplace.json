@@ -91,7 +91,7 @@
       "description": "Create, edit and convert presentations with the DeckCraft app installed on Windows, macOS or Linux: slides with bullets, pictures, charts, tables and notes, themes, transitions, PowerPoint pptx, pdf and slide images. Not affiliated with DeckCraft or Storytold.",
       "category": "Productivity",
       "brandColor": "#F26B1D",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/deckcraft-mcp-server",
@@ -114,12 +114,12 @@
       ],
       "icon": "icons/deckcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/deckcraft-mcp-server/releases/download/v1.0.1/deckcraft-mcp-server.mcpb",
-        "sha256": "d3d860c86e704532d43929cbca353bfb90e4b73fb9a888b2678ddd6d958dfa12",
-        "size": 276984
+        "url": "https://github.com/jhonsu01/deckcraft-mcp-server/releases/download/v1.0.2/deckcraft-mcp-server.mcpb",
+        "sha256": "84d46a1dfbe0ae015b03ae6d345523f83897ce4bdaae3a6fb880458eb37bc75e",
+        "size": 277009
       },
-      "releaseTag": "v1.0.1",
-      "releaseDate": "2026-12-04T22:23:58Z"
+      "releaseTag": "v1.0.2",
+      "releaseDate": "2026-12-05T09:18:24Z"
     },
     {
       "name": "designcraft-mcp-server",
@@ -128,7 +128,7 @@
       "description": "Lay out flyers, posters, brochures, menus, cards, certificates and book pages, mail-merge CSV data, edit .designcraft and InDesign .idml documents and export print-ready PDF (PDF/X-4), PNG, IDML, EPUB and HTML, using the DesignCraft publishing app installed on Windows, macOS or Linux. Not affiliated with DesignCraft or Storytold.",
       "category": "Design",
       "brandColor": "#7B2FF7",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/designcraft-mcp-server",
@@ -152,12 +152,12 @@
       ],
       "icon": "icons/designcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/designcraft-mcp-server/releases/download/v1.0.4/designcraft-mcp-server.mcpb",
-        "sha256": "a2e51e5e97bd3dd70fe1d424a9aaf610691d1eb1c15ae0d2c2e529c033cbbeff",
-        "size": 282922
+        "url": "https://github.com/jhonsu01/designcraft-mcp-server/releases/download/v1.0.5/designcraft-mcp-server.mcpb",
+        "sha256": "de319b314e5ab1d43b7e883e147b469a9d33b1ca81d302080ba8db139e529615",
+        "size": 282947
       },
-      "releaseTag": "v1.0.4",
-      "releaseDate": "2026-10-13T23:35:48Z"
+      "releaseTag": "v1.0.5",
+      "releaseDate": "2026-12-05T09:17:25Z"
     },
     {
       "name": "effectcraft-mcp-server",
@@ -166,7 +166,7 @@
       "description": "Create motion graphics, animated titles and visual effects (text, shapes, media, keyframes, expressions, 306 effects, templates) and render MP4, ProRes, WebM, GIF, image sequences and Lottie, using the EffectCraft compositor installed on Windows, macOS or Linux. Not affiliated with EffectCraft or Storytold.",
       "category": "Design",
       "brandColor": "#7C3AED",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/effectcraft-mcp-server",
@@ -191,12 +191,12 @@
       ],
       "icon": "icons/effectcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/effectcraft-mcp-server/releases/download/v1.0.5/effectcraft-mcp-server.mcpb",
-        "sha256": "27bd9ce3741eb0edfd16f03b0104c5c764a369340207fac5adc639d28ab9d041",
-        "size": 284575
+        "url": "https://github.com/jhonsu01/effectcraft-mcp-server/releases/download/v1.0.6/effectcraft-mcp-server.mcpb",
+        "sha256": "680cf3d9aa7aa2507280437383f3540a9392401cfc35e9ea0a150ce3cc1dcc04",
+        "size": 284598
       },
-      "releaseTag": "v1.0.5",
-      "releaseDate": "2026-10-13T23:35:54Z"
+      "releaseTag": "v1.0.6",
+      "releaseDate": "2026-12-05T09:17:32Z"
     },
     {
       "name": "figcraft-mcp-server",
@@ -243,7 +243,7 @@
       "description": "Split, trim, edit (effects, color looks, titles, speed, audio), join, convert and export video with the FilmCraft editor installed on Windows, macOS or Linux, and keep every edit editable. Not affiliated with FilmCraft or Storytold.",
       "category": "Design",
       "brandColor": "#EA580C",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/filmcraft-mcp-server",
@@ -268,12 +268,12 @@
       ],
       "icon": "icons/filmcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/filmcraft-mcp-server/releases/download/v1.1.5/filmcraft-mcp-server.mcpb",
-        "sha256": "e90022b71668b86776757e4f62f5259b24b51146c28e32ed75b500d24aae8d78",
-        "size": 286245
+        "url": "https://github.com/jhonsu01/filmcraft-mcp-server/releases/download/v1.1.6/filmcraft-mcp-server.mcpb",
+        "sha256": "a0ccfeb193a9d55a577004ded31c71281436c68d31261e868739be5fb60730dc",
+        "size": 286263
       },
-      "releaseTag": "v1.1.5",
-      "releaseDate": "2026-12-04T22:24:05Z"
+      "releaseTag": "v1.1.6",
+      "releaseDate": "2026-12-05T09:17:58Z"
     },
     {
       "name": "gridcraft-mcp-server",
@@ -282,7 +282,7 @@
       "description": "Build, edit, read and convert spreadsheets with the GridCraft app installed on Windows, macOS or Linux: sheets with live formulas, tables, formats, conditional formatting, charts and PivotTables, xlsx, csv, json, html and pdf. Not affiliated with GridCraft or Storytold.",
       "category": "Productivity",
       "brandColor": "#21A04F",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/gridcraft-mcp-server",
@@ -305,12 +305,12 @@
       ],
       "icon": "icons/gridcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/gridcraft-mcp-server/releases/download/v1.0.0/gridcraft-mcp-server.mcpb",
-        "sha256": "20e7c088f07bef2b8785697c2a85a9cad49152a41cd3ca5c242dc559d615d3ed",
-        "size": 279024
+        "url": "https://github.com/jhonsu01/gridcraft-mcp-server/releases/download/v1.0.1/gridcraft-mcp-server.mcpb",
+        "sha256": "ab2b3620c8c9f800c54ffc8cb4432f03a86aa3d648cce46765ef2b47255e9059",
+        "size": 279049
       },
-      "releaseTag": "v1.0.0",
-      "releaseDate": "2026-10-14T14:32:14Z"
+      "releaseTag": "v1.0.1",
+      "releaseDate": "2026-12-05T09:18:31Z"
     },
     {
       "name": "lightcraft-mcp-server",
@@ -319,7 +319,7 @@
       "description": "Develop photos and raw files (auto tone, white balance, 114 sliders, presets, profiles, masks, spot healing, crop), merge HDR and panoramas, cull by sharpness and export JPEG, TIFF, WebP, AVIF or DNG, using the LightCraft raw developer installed on Windows, macOS or Linux. Not affiliated with LightCraft or Storytold.",
       "category": "Design",
       "brandColor": "#F59E0B",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/lightcraft-mcp-server",
@@ -343,12 +343,12 @@
       ],
       "icon": "icons/lightcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/lightcraft-mcp-server/releases/download/v1.0.3/lightcraft-mcp-server.mcpb",
-        "sha256": "e05f7cdc62b670cd72fac1e6227ba74d9eacb6d1e8bdee779d0b8185be503722",
-        "size": 308478
+        "url": "https://github.com/jhonsu01/lightcraft-mcp-server/releases/download/v1.0.4/lightcraft-mcp-server.mcpb",
+        "sha256": "c92435b815f57cba5ac3fc0b2c74c3309a0a91a2a36c9e2a15115a398c7346f2",
+        "size": 308502
       },
-      "releaseTag": "v1.0.3",
-      "releaseDate": "2026-10-13T23:35:59Z"
+      "releaseTag": "v1.0.4",
+      "releaseDate": "2026-12-05T09:17:38Z"
     },
     {
       "name": "mailcraft-mcp-server",
@@ -432,7 +432,7 @@
       "description": "Read, split, merge, organize, watermark, protect, redact, fill, sign, convert, compress and OCR PDFs with the PdfCraft editor installed on Windows, macOS or Linux. Not affiliated with PdfCraft or Storytold.",
       "category": "Productivity",
       "brandColor": "#DC2626",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/pdfcraft-mcp-server",
@@ -467,12 +467,12 @@
       ],
       "icon": "icons/pdfcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/pdfcraft-mcp-server/releases/download/v1.0.3/pdfcraft-mcp-server.mcpb",
-        "sha256": "3caddf6bc278948adf5f8e01c2c94ab34ab38df2fef0ab1e7cd894d49cbb6d04",
-        "size": 281150
+        "url": "https://github.com/jhonsu01/pdfcraft-mcp-server/releases/download/v1.0.4/pdfcraft-mcp-server.mcpb",
+        "sha256": "28e88d389489f76e7155d5ae233da4889512f39d1171dd6ec1eb79eda67f7f91",
+        "size": 281164
       },
-      "releaseTag": "v1.0.3",
-      "releaseDate": "2026-10-13T23:36:14Z"
+      "releaseTag": "v1.0.4",
+      "releaseDate": "2026-12-05T09:18:05Z"
     },
     {
       "name": "photocraft-mcp-server",
@@ -481,7 +481,7 @@
       "description": "Edit photos (resize, crop, adjustments, Camera Raw, filters, remove background, text, shapes, layer styles), create designs and convert between PSD, TIFF, PNG, JPEG, WebP, EXR and more, using the PhotoCraft editor installed on Windows, macOS or Linux. Not affiliated with PhotoCraft or Storytold.",
       "category": "Design",
       "brandColor": "#2563EB",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/photocraft-mcp-server",
@@ -505,12 +505,12 @@
       ],
       "icon": "icons/photocraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/photocraft-mcp-server/releases/download/v1.0.3/photocraft-mcp-server.mcpb",
-        "sha256": "2a6524ec4465ca8e1440e95733ce450477b8965d4f5a2cca5e62eb1cce89d054",
-        "size": 284890
+        "url": "https://github.com/jhonsu01/photocraft-mcp-server/releases/download/v1.0.4/photocraft-mcp-server.mcpb",
+        "sha256": "20e47c8149d767e9aed90a62cc53a86a6159fe1addf6ccfde007116227731ad2",
+        "size": 284910
       },
-      "releaseTag": "v1.0.3",
-      "releaseDate": "2026-10-13T23:36:04Z"
+      "releaseTag": "v1.0.4",
+      "releaseDate": "2026-12-05T09:17:45Z"
     },
     {
       "name": "soundcraft-mcp-server",
@@ -519,7 +519,7 @@
       "description": "Make music and audio with the SoundCraft DAW installed on Windows, macOS or Linux: multitrack sessions from audio files and synth or drum notes, effects, busses, mixdowns with loudness, stems, MIDI, audio processing and conversion. Not affiliated with SoundCraft or Storytold.",
       "category": "Audio",
       "brandColor": "#1BA6C9",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/soundcraft-mcp-server",
@@ -543,12 +543,12 @@
       ],
       "icon": "icons/soundcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/soundcraft-mcp-server/releases/download/v1.0.0/soundcraft-mcp-server.mcpb",
-        "sha256": "c0ef32539d11237452b9bad515df28b8cb898a0d8ac8da24650cda8780589a04",
-        "size": 296201
+        "url": "https://github.com/jhonsu01/soundcraft-mcp-server/releases/download/v1.0.1/soundcraft-mcp-server.mcpb",
+        "sha256": "7113b1e5fbf790f0a0877b17594afcbb325a5340ceb5f4877d44acafd5b85095",
+        "size": 296229
       },
-      "releaseTag": "v1.0.0",
-      "releaseDate": "2026-10-14T14:32:06Z"
+      "releaseTag": "v1.0.1",
+      "releaseDate": "2026-12-05T09:18:18Z"
     },
     {
       "name": "texturecraft-mcp-server",
@@ -622,7 +622,7 @@
       "description": "Vectorize images, convert between SVG, PDF, AI, EPS, DXF, PNG and more, create and recolor vector designs with shapes, text, charts and effects, using the VectorCraft editor installed on Windows, macOS or Linux. Not affiliated with VectorCraft or Storytold.",
       "category": "Design",
       "brandColor": "#059669",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/vectorcraft-mcp-server",
@@ -646,12 +646,12 @@
       ],
       "icon": "icons/vectorcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/vectorcraft-mcp-server/releases/download/v1.0.5/vectorcraft-mcp-server.mcpb",
-        "sha256": "06bba9c97b1e386cf8f5133b903a402920732ef4abc0ac746889c07ed150ba6b",
-        "size": 294062
+        "url": "https://github.com/jhonsu01/vectorcraft-mcp-server/releases/download/v1.0.6/vectorcraft-mcp-server.mcpb",
+        "sha256": "9fd495cd734f076a9f530443cec60c61076cf8ce2f86cef2d157cc13caa91ff1",
+        "size": 294077
       },
-      "releaseTag": "v1.0.5",
-      "releaseDate": "2026-10-13T23:36:09Z"
+      "releaseTag": "v1.0.6",
+      "releaseDate": "2026-12-05T09:17:51Z"
     },
     {
       "name": "wordcraft-mcp-server",
@@ -660,7 +660,7 @@
       "description": "Write, edit (find/replace, comments, tracked changes), mail-merge, convert and preview documents with the WordCraft word processor installed on Windows, macOS or Linux. Not affiliated with WordCraft or Storytold.",
       "category": "Productivity",
       "brandColor": "#2B579A",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/wordcraft-mcp-server",
@@ -685,13 +685,13 @@
       ],
       "icon": "icons/wordcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/wordcraft-mcp-server/releases/download/v1.0.3/wordcraft-mcp-server.mcpb",
-        "sha256": "bef7eb3006a1351eb18cefcec21ceb3a8bd3050cb3445bb1bf1916c56c54fc4e",
-        "size": 274272
+        "url": "https://github.com/jhonsu01/wordcraft-mcp-server/releases/download/v1.0.4/wordcraft-mcp-server.mcpb",
+        "sha256": "658b081386701a6fc4bd21fe52b7a13a16619d0b2c9ecef66c8237dd7f2237d4",
+        "size": 274290
       },
-      "releaseTag": "v1.0.3",
-      "releaseDate": "2026-12-04T22:34:25Z"
+      "releaseTag": "v1.0.4",
+      "releaseDate": "2026-12-05T09:18:11Z"
     }
   ],
-  "updatedAt": "2026-12-05T09:10:42.617Z"
+  "updatedAt": "2026-12-05T09:19:05.853Z"
 }
