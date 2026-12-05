@@ -357,7 +357,7 @@
       "description": "Read, search and convert mail with the MailCraft app installed on Windows, macOS or Linux: messages of mailboxes, .eml, .mbox and Outlook .pst files, calendars and contacts, conversion between .mailcraft, .mbox, .eml, .ics and .vcf, and drafts saved as .eml. Never sends mail. Not affiliated with MailCraft or UCS Labs.",
       "category": "Productivity",
       "brandColor": "#1E5BD8",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/mailcraft-mcp-server",
@@ -381,12 +381,12 @@
       ],
       "icon": "icons/mailcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/mailcraft-mcp-server/releases/download/v1.0.0/mailcraft-mcp-server.mcpb",
-        "sha256": "18c1159c5ff1257d5e607fe7883728261bffc81cacce3fdc849589bef59668e2",
-        "size": 298261
+        "url": "https://github.com/jhonsu01/mailcraft-mcp-server/releases/download/v1.0.1/mailcraft-mcp-server.mcpb",
+        "sha256": "6da7afd8d74d12cee368525567efabdd7d83684e671a82b02ff6c856daee6b88",
+        "size": 298305
       },
-      "releaseTag": "v1.0.0",
-      "releaseDate": "2026-12-05T03:57:09Z"
+      "releaseTag": "v1.0.1",
+      "releaseDate": "2026-12-05T09:10:32Z"
     },
     {
       "name": "materialcraft-mcp-server",
@@ -395,7 +395,7 @@
       "description": "Make PBR materials with the MaterialCraft app installed on Windows, macOS or Linux: materials from a photo or from values, cooking of Substance Designer .sbs and .mcraft packages into texture maps, portable .mcmat materials and 3D renders. Not affiliated with MaterialCraft or Storytold.",
       "category": "Design",
       "brandColor": "#138A96",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/materialcraft-mcp-server",
@@ -418,12 +418,12 @@
       ],
       "icon": "icons/materialcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/materialcraft-mcp-server/releases/download/v1.0.0/materialcraft-mcp-server.mcpb",
-        "sha256": "574c5c3174c042e249077232e12a406eed4cd380580f2140a6d52d3983c2f9b2",
-        "size": 306923
+        "url": "https://github.com/jhonsu01/materialcraft-mcp-server/releases/download/v1.0.1/materialcraft-mcp-server.mcpb",
+        "sha256": "84fc5ad25b0e50c31e7738d269eeeebd1b7e20241de174f5e3521c3b67bb6769",
+        "size": 306991
       },
-      "releaseTag": "v1.0.0",
-      "releaseDate": "2026-12-05T03:57:05Z"
+      "releaseTag": "v1.0.1",
+      "releaseDate": "2026-12-05T09:10:26Z"
     },
     {
       "name": "pdfcraft-mcp-server",
@@ -693,5 +693,5 @@
       "releaseDate": "2026-12-04T22:34:25Z"
     }
   ],
-  "updatedAt": "2026-12-05T03:58:24.845Z"
+  "updatedAt": "2026-12-05T09:10:42.617Z"
 }
