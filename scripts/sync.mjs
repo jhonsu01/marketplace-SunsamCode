@@ -13,7 +13,7 @@
 import { createHash } from "node:crypto";
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
-import { extname, join } from "node:path";
+import { extname, join, resolve, sep } from "node:path";
 import { inflateRawSync } from "node:zlib";
 
 const ROOT = new URL("..", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1");
@@ -87,14 +87,19 @@ async function syncConnector(source) {
   if (!manifestEntry) throw new Error(`${source.repo}: package has no manifest.json`);
   const manifest = JSON.parse(manifestEntry().toString("utf8").replace(/^﻿/u, ""));
   const name = String(manifest.name);
+  // the release's manifest names files under icons/ and goes into commit messages: accept plain names only
+  if (!/^[a-z0-9][a-z0-9._-]{0,99}$/iu.test(name)) throw new Error(`${source.repo}: manifest name ${JSON.stringify(name)} is not a plain name`);
+  if (!/^[0-9A-Za-z][0-9A-Za-z.+-]{0,49}$/u.test(String(manifest.version))) throw new Error(`${source.repo}: manifest version ${JSON.stringify(manifest.version)} is not a plain version`);
 
   let icon;
   const iconPath = typeof manifest.icon === "string" ? manifest.icon.replace(/^\.\//u, "") : null;
   if (iconPath && zip.has(iconPath)) {
     const ext = extname(iconPath).toLowerCase() || ".png";
+    if (![".png", ".svg", ".jpg", ".jpeg", ".webp"].includes(ext)) throw new Error(`${source.repo}: icon type ${ext} is not allowed`);
     icon = `icons/${name}${ext}`;
     const data = zip.get(iconPath)();
     const target = join(ROOT, icon);
+    if (!resolve(target).startsWith(resolve(ROOT, "icons") + sep)) throw new Error(`${source.repo}: icon path leaves icons/`);
     const current = existsSync(target) ? await readFile(target) : null;
     if (!current || !current.equals(data)) {
       if (CHECK) throw new Error(`${icon} would change`);

@@ -38,7 +38,8 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add marketplace.json icons
-            git commit -m "sync: $(node -p "require('./marketplace.json').connectors.map(c => c.name.replace('-mcp-server','') + '@' + c.version).join(', ')")"
+            node -e "const m=require('./marketplace.json');const ok=/^[A-Za-z0-9._@+-]+$/;process.stdout.write('sync: '+m.connectors.map(c=>c.name.replace('-mcp-server','')+'@'+c.version).filter(x=>ok.test(x)).join(', ')+'
+')" | git commit -F -
             git push
           else
             echo "No changes"
