@@ -16,7 +16,7 @@
       "description": "Make 2D animations with the AniCraft app installed on Windows, macOS or Linux: layers of shapes and text with eased keyframe tweens, edits of .anicraft and Animate .fla files, and export to GIF, MP4, WebM, animated PNG / WebP, HTML, Lottie and sprite sheets. Not affiliated with AniCraft or Storytold.",
       "category": "Design",
       "brandColor": "#C9B400",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/anicraft-mcp-server",
@@ -39,12 +39,12 @@
       ],
       "icon": "icons/anicraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/anicraft-mcp-server/releases/download/v1.0.0/anicraft-mcp-server.mcpb",
-        "sha256": "76b69ce8f6842e530fc22d6848181585a771ba6a750f3bafa1834e0400b95bb5",
-        "size": 315681
+        "url": "https://github.com/jhonsu01/anicraft-mcp-server/releases/download/v1.0.1/anicraft-mcp-server.mcpb",
+        "sha256": "a66f0b5bbd261b2efe53778d304236ebc2bd52c0db1a80dfded5493a96fa72ec",
+        "size": 315936
       },
-      "releaseTag": "v1.0.0",
-      "releaseDate": "2026-12-05T03:56:55Z"
+      "releaseTag": "v1.0.1",
+      "releaseDate": "2026-12-05T14:09:04Z"
     },
     {
       "name": "audacity-mcp-server",
@@ -205,7 +205,7 @@
       "description": "Design screens, web pages, components and icons with the FigCraft app installed on Windows, macOS or Linux: frames with auto layout, text, shapes and components with instances, a design review with automatic fixes, and export to PNG, JPG, SVG, PDF and WEBP. Not affiliated with FigCraft or Storytold.",
       "category": "Design",
       "brandColor": "#12C996",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/figcraft-mcp-server",
@@ -229,12 +229,12 @@
       ],
       "icon": "icons/figcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/figcraft-mcp-server/releases/download/v1.0.0/figcraft-mcp-server.mcpb",
-        "sha256": "8d6c3da8a305363961b93930eafc01f53d35134174aa72693294a455fb6c63bf",
-        "size": 305624
+        "url": "https://github.com/jhonsu01/figcraft-mcp-server/releases/download/v1.0.1/figcraft-mcp-server.mcpb",
+        "sha256": "a0fa6628931961a1b31401ca88cae094fa6d4cfa1db8c299acae050ade36763f",
+        "size": 305869
       },
-      "releaseTag": "v1.0.0",
-      "releaseDate": "2026-12-05T03:56:51Z"
+      "releaseTag": "v1.0.1",
+      "releaseDate": "2026-12-05T14:08:59Z"
     },
     {
       "name": "filmcraft-mcp-server",
@@ -357,7 +357,7 @@
       "description": "Read, search and convert mail with the MailCraft app installed on Windows, macOS or Linux: messages of mailboxes, .eml, .mbox and Outlook .pst files, calendars and contacts, conversion between .mailcraft, .mbox, .eml, .ics and .vcf, and drafts saved as .eml. Never sends mail. Not affiliated with MailCraft or UCS Labs.",
       "category": "Productivity",
       "brandColor": "#1E5BD8",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/mailcraft-mcp-server",
@@ -381,12 +381,12 @@
       ],
       "icon": "icons/mailcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/mailcraft-mcp-server/releases/download/v1.0.1/mailcraft-mcp-server.mcpb",
-        "sha256": "6da7afd8d74d12cee368525567efabdd7d83684e671a82b02ff6c856daee6b88",
-        "size": 298305
+        "url": "https://github.com/jhonsu01/mailcraft-mcp-server/releases/download/v1.0.2/mailcraft-mcp-server.mcpb",
+        "sha256": "db32d2d51f3d83a14e11d1e451bb89143a5533fc7ded2a1a6c4d68fd8adc7fed",
+        "size": 298534
       },
-      "releaseTag": "v1.0.1",
-      "releaseDate": "2026-12-05T09:10:32Z"
+      "releaseTag": "v1.0.2",
+      "releaseDate": "2026-12-05T14:09:19Z"
     },
     {
       "name": "materialcraft-mcp-server",
@@ -395,7 +395,7 @@
       "description": "Make PBR materials with the MaterialCraft app installed on Windows, macOS or Linux: materials from a photo or from values, cooking of Substance Designer .sbs and .mcraft packages into texture maps, portable .mcmat materials and 3D renders. Not affiliated with MaterialCraft or Storytold.",
       "category": "Design",
       "brandColor": "#138A96",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/materialcraft-mcp-server",
@@ -418,12 +418,12 @@
       ],
       "icon": "icons/materialcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/materialcraft-mcp-server/releases/download/v1.0.1/materialcraft-mcp-server.mcpb",
-        "sha256": "84fc5ad25b0e50c31e7738d269eeeebd1b7e20241de174f5e3521c3b67bb6769",
-        "size": 306991
+        "url": "https://github.com/jhonsu01/materialcraft-mcp-server/releases/download/v1.0.2/materialcraft-mcp-server.mcpb",
+        "sha256": "62f97794bb136e32638f2ef24e1fb6b392fc79b6652cf6422f02f4795b1fa9e0",
+        "size": 307287
       },
-      "releaseTag": "v1.0.1",
-      "releaseDate": "2026-12-05T09:10:26Z"
+      "releaseTag": "v1.0.2",
+      "releaseDate": "2026-12-05T14:09:15Z"
     },
     {
       "name": "parametric-cad-mcp-server",
@@ -594,7 +594,7 @@
       "description": "Texture 3D models with the TextureCraft app installed on Windows, macOS or Linux: fills, procedural patterns, built-in materials, projected pictures and decals on your meshes, baked mesh maps, and texture export for glTF, Unreal, Unity, Blender and Godot with the mesh. Not affiliated with TextureCraft or Storytold.",
       "category": "Design",
       "brandColor": "#C4622A",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/texturecraft-mcp-server",
@@ -616,12 +616,12 @@
       ],
       "icon": "icons/texturecraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/texturecraft-mcp-server/releases/download/v1.0.0/texturecraft-mcp-server.mcpb",
-        "sha256": "872a606fd6022340fa64d428e5b4b6c84ad1b9c94b7dd5ce917df318bd7ebe67",
-        "size": 301178
+        "url": "https://github.com/jhonsu01/texturecraft-mcp-server/releases/download/v1.0.1/texturecraft-mcp-server.mcpb",
+        "sha256": "56b9c8638a9492c169fa1150dda175faa8293029be26541747cfea869bd085e9",
+        "size": 301484
       },
-      "releaseTag": "v1.0.0",
-      "releaseDate": "2026-12-05T03:57:00Z"
+      "releaseTag": "v1.0.1",
+      "releaseDate": "2026-12-05T14:09:09Z"
     },
     {
       "name": "vectormagic-mcp-server",
@@ -697,7 +697,7 @@
       "description": "Write, edit (find/replace, comments, tracked changes), mail-merge, convert and preview documents with the WordCraft word processor installed on Windows, macOS or Linux. Not affiliated with WordCraft or Storytold.",
       "category": "Productivity",
       "brandColor": "#2B579A",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/wordcraft-mcp-server",
@@ -722,13 +722,13 @@
       ],
       "icon": "icons/wordcraft-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/wordcraft-mcp-server/releases/download/v1.0.4/wordcraft-mcp-server.mcpb",
-        "sha256": "658b081386701a6fc4bd21fe52b7a13a16619d0b2c9ecef66c8237dd7f2237d4",
-        "size": 274290
+        "url": "https://github.com/jhonsu01/wordcraft-mcp-server/releases/download/v1.0.5/wordcraft-mcp-server.mcpb",
+        "sha256": "4a9322f22a777488f85b66c8733b34c984ff155db04adf0cb3be70265eb492e7",
+        "size": 274565
       },
-      "releaseTag": "v1.0.4",
-      "releaseDate": "2026-12-05T09:18:11Z"
+      "releaseTag": "v1.0.5",
+      "releaseDate": "2026-12-05T14:09:24Z"
     }
   ],
-  "updatedAt": "2026-12-05T09:33:13.463Z"
+  "updatedAt": "2026-12-05T14:10:02.973Z"
 }
