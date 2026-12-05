@@ -432,7 +432,7 @@
       "description": "Model parametric 3D parts with the SolidCraft CAD app installed on Windows, macOS or Linux: parameters and features (boxes, cylinders, holes, fillets, shells, sketches, patterns), edits by parameter, STEP, STL, 3MF, OBJ and GLB export, measurements and pictures. Not affiliated with SolidCraft or Tangency Labs.",
       "category": "Design",
       "brandColor": "#0F766E",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Jhon Supelano",
       "license": "Apache-2.0",
       "repository": "https://github.com/jhonsu01/parametric-cad-mcp-server",
@@ -455,12 +455,12 @@
       ],
       "icon": "icons/parametric-cad-mcp-server.png",
       "mcpb": {
-        "url": "https://github.com/jhonsu01/parametric-cad-mcp-server/releases/download/v1.0.0/parametric-cad-mcp-server.mcpb",
-        "sha256": "f326bbd87e491744ea3dacf3590396bd15483c5681c57f650b9ada564f406855",
-        "size": 293608
+        "url": "https://github.com/jhonsu01/parametric-cad-mcp-server/releases/download/v1.0.1/parametric-cad-mcp-server.mcpb",
+        "sha256": "0b5189a8c7d91d2cd90a01e422d0300db7577f65c0a0bacaa9aadc9eb27bb88f",
+        "size": 293893
       },
-      "releaseTag": "v1.0.0",
-      "releaseDate": "2026-12-05T09:27:45Z"
+      "releaseTag": "v1.0.1",
+      "releaseDate": "2026-12-05T09:32:58Z"
     },
     {
       "name": "pdfcraft-mcp-server",
@@ -730,5 +730,5 @@
       "releaseDate": "2026-12-05T09:18:11Z"
     }
   ],
-  "updatedAt": "2026-12-05T09:28:30.799Z"
+  "updatedAt": "2026-12-05T09:33:13.463Z"
 }
