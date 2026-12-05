@@ -426,6 +426,43 @@
       "releaseDate": "2026-12-05T09:10:26Z"
     },
     {
+      "name": "parametric-cad-mcp-server",
+      "displayName": "Parametric CAD Bridge",
+      "shortDescription": "Model parametric 3D parts and export STEP and STL with your local SolidCraft",
+      "description": "Model parametric 3D parts with the SolidCraft CAD app installed on Windows, macOS or Linux: parameters and features (boxes, cylinders, holes, fillets, shells, sketches, patterns), edits by parameter, STEP, STL, 3MF, OBJ and GLB export, measurements and pictures. Not affiliated with SolidCraft or Tangency Labs.",
+      "category": "Design",
+      "brandColor": "#0F766E",
+      "version": "1.0.0",
+      "author": "Jhon Supelano",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/jhonsu01/parametric-cad-mcp-server",
+      "homepage": "https://github.com/jhonsu01/parametric-cad-mcp-server",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "tools": [
+        "create_part",
+        "edit_part",
+        "export_part",
+        "render_part",
+        "get_part_info",
+        "list_solidcraft_catalog",
+        "run_solidcraft_commands",
+        "open_in_solidcraft",
+        "get_solidcraft_status"
+      ],
+      "icon": "icons/parametric-cad-mcp-server.png",
+      "mcpb": {
+        "url": "https://github.com/jhonsu01/parametric-cad-mcp-server/releases/download/v1.0.0/parametric-cad-mcp-server.mcpb",
+        "sha256": "f326bbd87e491744ea3dacf3590396bd15483c5681c57f650b9ada564f406855",
+        "size": 293608
+      },
+      "releaseTag": "v1.0.0",
+      "releaseDate": "2026-12-05T09:27:45Z"
+    },
+    {
       "name": "pdfcraft-mcp-server",
       "displayName": "PdfCraft Bridge",
       "shortDescription": "Merge, split, OCR, sign and convert PDFs with your local PdfCraft",
@@ -693,5 +730,5 @@
       "releaseDate": "2026-12-05T09:18:11Z"
     }
   ],
-  "updatedAt": "2026-12-05T09:19:05.853Z"
+  "updatedAt": "2026-12-05T09:28:30.799Z"
 }

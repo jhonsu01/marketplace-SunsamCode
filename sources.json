@@ -114,6 +114,12 @@
       "category": "Productivity",
       "brandColor": "#1E5BD8",
       "shortDescription": "Read, search and convert mail files and draft replies with your local MailCraft"
+    },
+    {
+      "repo": "jhonsu01/parametric-cad-mcp-server",
+      "category": "Design",
+      "brandColor": "#0F766E",
+      "shortDescription": "Model parametric 3D parts and export STEP and STL with your local SolidCraft"
     }
   ]
 }
